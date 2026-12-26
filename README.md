@@ -4,11 +4,7 @@
 
 [Download the signed Android app · v2.3](./CelestialCodex-2.3.apk?raw=true) · [Installation](#installation) · [Build from source](#build-from-source)
 
-> When have you kept the peace at the expense of saying what you wanted?
-
-One person might recall a meeting where they bit their tongue. Another might remember the one argument they decided to walk away from. The same question can open two very different conversations.
-
-The Celestial Codex takes a birthday and brings together zodiac traditions, mythology, relationship dynamics and daily biorhythms. Start with a question, follow the answer and use the tabs to explore whatever catches your interest.
+The Celestial Codex takes single birthday or a couple's (friends, lovers, whatever. We don't judge) birthdays, and brings together zodiac traditions, mythology, relationship dynamics and daily biorhythms. Start with a question, follow the answer and use the tabs to explore whatever catches your interest.
 
 ![Three screens from version 2.3 showing an individual reading, a paired reading and two sets of biorhythm curves](./CelestialCodex-2.3.png)
 
